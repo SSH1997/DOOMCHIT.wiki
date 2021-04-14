@@ -4,5 +4,5 @@
 - [화면 설계](https://github.com/SSH1997/DOOMCHIT/wiki/%ED%99%94%EB%A9%B4-%EC%84%A4%EA%B3%84)
 ---
 ### Rules
-- []()
+- [브랜치 전략](https://github.com/SSH1997/DOOMCHIT/wiki/%EB%B8%8C%EB%9E%9C%EC%B9%98-%EC%A0%84%EB%9E%B5)
 ---
